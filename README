@@ -1,23 +1,30 @@
-
-# Meu Primeiro Projeto
+# TaskFlow
 
 Este é meu primeiro projeto publicado no GitHub. Foi desenvolvido para praticar meus conhecimentos em programação.
 
 ## Sobre o projeto
 
-O objetivo deste projeto é Organizar sua rotina e
+O TaskFlow é uma aplicação de gerenciamento de tarefas
+que permite organizar atividades, acompanhar o fluxo de tarefas.
+
 
 ## Tecnologias utilizadas
 
-- HTML5
-- CSS3
-- JavaScript
+- Python
+- JSON
 
 ## Funcionalidades
 
-- [x] Estrutura inicial do projeto
-- [x] Estilização da página
-- [ ] Novas funcionalidades em desenvolvimento
+- [x] Estrutura inicial do projeto 
+- [x] Cadastrar uma tarefa.
+- [x] Excluir uma tarefa.
+- [x] Listar tarefas cadastradas.
+- [x] Execução local
+- [x] Arquivos sendo salvos sem se perder
+- [ ] Atualizar uma tarefas
+- [ ] marcar uma tarefa como concluida
+
+
 
 ## Como executar o projeto
 
@@ -27,8 +34,4 @@ O objetivo deste projeto é Organizar sua rotina e
 
 ## Autor
 
-Desenvolvido por **Jean Pessanha**.
-
-- GitHub: [@seuusuario](https://github.com/seuusuario)
-
----
+Desenvolvido por **Jean**.
