@@ -22,7 +22,9 @@ while True:
     print("1. Adicionar tarefa")
     print("2. Listar tarefas")
     print("3. Remover tarefa")
-    print("4. Sair")
+    print("4. atualizar tarefa")
+    print("5. marcar tarefa como concluída")
+    print("6. Sair")
     opcao = input("Digite o número da opção desejada: ")
     if opcao == "1":
         tarefa = input("Digite a descrição da tarefa: ")
@@ -42,7 +44,22 @@ while True:
         else:
             print("ID inválido. Por favor, tente novamente.")
     elif opcao == "4":
-        print("Saindo do Gerenciador de Tarefas. Até logo!")
-        break
-    else:
+        tarefa_id = input("Digite o ID da tarefa que deseja atualizar: ")
+        if 1 <= int(tarefa_id) <= len(tarefas):
+            nova_descrição = input("Digite a nova descrição da tarefa:")
+            tarefas[int(tarefa_id) - 1] = nova_descrição
+            salvar_tarefas(tarefas)
+        else:
+            print("ID inválido. Por favor, tente novamente.")
+    elif opcao == "5":
+        tarefa_id = input("Digite o ID da tarefa que deseja marcar como concluída:")
+        tarefa_id = int(tarefa_id) 
+        if 1 <= tarefa_id <= len(tarefas):
+            tarefas[tarefa_id - 1] = f"{tarefas[tarefa_id - 1]} (Concluída)"
+            salvar_tarefas(tarefas)
+            print(f"Tarefa '{tarefas[tarefa_id]}' marcada como concluída!")    
+    elif opcao == "6":
+        print("Saindo do programa...")
+        break   
+    else: 
         print("Opção inválida. Por favor, tente novamente.")
