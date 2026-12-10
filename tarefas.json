@@ -1,7 +1,20 @@
 {
     "tarefas": [
+<<<<<<< HEAD
         "estudar inglês",
         "escrever codigo",
         "subir o codigo"
+=======
+        "estudar inglês (Concluída)",
+        "codar",
+        "estudar inglês",
+        "break fast",
+        "revisar codigo",
+        "calistenia",
+        "I (Concluída)",
+        "ler",
+        "comer",
+        "comer 1"
+>>>>>>> 9a6ba1b ( tempo de carregamento adicionado)
     ]
 }
