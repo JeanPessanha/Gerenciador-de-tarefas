@@ -1,5 +1,7 @@
 import json
 import os
+from time import sleep
+
 
 Arquivo = "tarefas.json"
 
@@ -30,9 +32,16 @@ while True:
         tarefa = input("Digite a descrição da tarefa: ")
         tarefas.append(tarefa)
         salvar_tarefas(tarefas)
+        print("loading", end="", flush=True)
+        for i in range(3):
+            print(".", end="", flush=True)
+            sleep(1)
         print(f"Tarefa '{tarefa}' adicionada com sucesso!")
     elif opcao == "2":
-        print("Listando todas as tarefas...")
+        print("Listando todas as tarefas", end="", flush=True)
+        for i in range(3):
+                    print(".", end="", flush=True)
+                    sleep(1)
         for i, tarefa in enumerate(tarefas):
             print(f"{i + 1}. {tarefa}")
     elif opcao == "3":
@@ -40,6 +49,10 @@ while True:
         if 1 <= int(tarefa_id) <= len(tarefas):
             tarefa_removida = tarefas.pop(int(tarefa_id) - 1)
             salvar_tarefas(tarefas)
+            print("loading", end="", flush=True)
+            for i in range(3):
+                print(".", end="", flush=True)
+                sleep(1)
             print(f"Tarefa '{tarefa_removida}' removida com sucesso!")
         else:
             print("ID inválido. Por favor, tente novamente.")
@@ -57,9 +70,14 @@ while True:
         if 1 <= tarefa_id <= len(tarefas):
             tarefas[tarefa_id - 1] = f"{tarefas[tarefa_id - 1]} (Concluída)"
             salvar_tarefas(tarefas)
-            print(f"Tarefa '{tarefas[tarefa_id]}' marcada como concluída!")    
+            print("loading", end="", flush=True)
+            for i in range(3):
+                print(".", end="", flush=True)
+                sleep(1)
+            print(f"Tarefa '{tarefas[tarefa_id - 1]}' marcada como concluída!")    
     elif opcao == "6":
         print("Saindo do programa...")
         break   
     else: 
         print("Opção inválida. Por favor, tente novamente.")
+        
