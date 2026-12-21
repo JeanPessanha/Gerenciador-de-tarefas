@@ -1,43 +1,4 @@
-<<<<<<< HEAD
 
-# TaskFlow
-
-Este é meu primeiro projeto publicado no GitHub. Foi desenvolvido para praticar meus conhecimentos em programação.
-
-## Sobre o projeto
-
-O TaskFlow é uma aplicação de gerenciamento de tarefas
-que permite organizar atividades, acompanhar o fluxo de tarefas.
-
-
-## Tecnologias utilizadas
-
-- Python
-- JSON
-
-## Funcionalidades
-
-- [x] Estrutura inicial do projeto 
-- [x] Cadastrar uma tarefa.
-- [x] Excluir uma tarefa.
-- [x] Listar tarefas cadastradas.
-- [x] Execução local
-- [x] Arquivos sendo salvos sem se perder
-- [ ] Atualizar uma tarefas
-- [ ] marcar uma tarefa como concluida
-
-
-
-## Como executar o projeto
-
-1. Faça o download do repositório.
-2. Abra a pasta do projeto.
-3. Execute o arquivo gerenciador.py no seu editor.
-
-## Autor
-
-Desenvolvido por **Jean**.
-=======
 # TaskFlow
 
 Este é meu primeiro projeto publicado no GitHub. Foi desenvolvido para praticar meus conhecimentos em programação.
@@ -75,4 +36,3 @@ que permite organizar atividades, acompanhar o fluxo de tarefas.
 ## Autor
 
 Desenvolvido por **Jean**.
->>>>>>> 73818ea7ded0791aee0f110990370d577ce2cf29
